@@ -1,0 +1,7 @@
+/* Indents the space entries under "Spaces" in the desktop sidebar. Space links point to
+   /files/spaces/project/<alias>; "Spaces" itself points to /files/spaces/projects, so it does not
+   match. This targets OpenCloud Web's own sidebar markup (Web 9.0): if that changes, the entries
+   only lose the indent. */
+#web-nav-sidebar .oc-sidebar-nav-item-link[href*='/spaces/project/'] {
+  padding-inline-start: 1.75rem;
+}
